@@ -1,0 +1,16 @@
+{
+  "id": "dsh-chat-tweaks",
+  "version": "0.1.0",
+  "main": "./lib/index.js",
+  "description": "DSH web UI-tweak plugin: show the provider display name in the composer model seat, remove the chat column max-width, and more — every feature is a switch on the dedicated Settings → Chat Tweaks page.",
+  "engines": {
+    "dsh": ">=0.0.1"
+  },
+  "contributes": {
+    "tools": [],
+    "skills": []
+  },
+  "client": {
+    "main": "./lib/client.js"
+  }
+}
